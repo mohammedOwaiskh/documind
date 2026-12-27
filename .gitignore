@@ -209,3 +209,6 @@ __marimo__/
 
 *.drawio*
 data/*.pdf
+
+# Claude documentations
+CLAUDE.md

@@ -212,3 +212,4 @@ data/*.pdf
 
 # Claude documentations
 CLAUDE.md
+.claude/
